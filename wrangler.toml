@@ -1,0 +1,8 @@
+name = "portfolio"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "./dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "portfolio-blog"
+database_id = "YOUR_DATABASE_ID"
